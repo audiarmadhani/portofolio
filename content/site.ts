@@ -10,7 +10,7 @@ export const site: SiteConfig = {
     description:
       "Dark-mode portfolio: product design, UI systems, and scroll-polished storytelling.",
     // Set when you deploy (used for Open Graph metadata base)
-    // siteUrl: "https://example.com",
+    siteUrl: "https://audiarmadhani.vercel.app/",
   },
   nav: {
     brand: "AA",
