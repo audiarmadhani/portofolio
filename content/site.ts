@@ -35,7 +35,7 @@ export const site: SiteConfig = {
     backgroundWord: "DESIGN",
   },
   about: {
-    heading: "Designing with purpose",
+    heading: "Building products that matter",
     paragraphs: [
       "I work across technology, operations, data analysis, and business development in fast-paced startup environments.",
       "I build scalable systems, automation workflows, and data-driven products with a strong focus on growth and execution.",
