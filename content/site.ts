@@ -37,8 +37,8 @@ export const site: SiteConfig = {
   about: {
     heading: "Designing with purpose",
     paragraphs: [
-      "I partner with teams to shape product narratives: discovery, IA, UI kits, and the handoff details that keep engineering fast.",
-      "This site is a single editable file away from your real story — swap copy, drop assets in `public/`, and ship.",
+      "I work across technology, operations, data analysis, and business development in fast-paced startup environments.",
+      "I build scalable systems, automation workflows, and data-driven products with a strong focus on growth and execution.",
     ],
     // image: "/workspace.jpg",
     imageAlt: "Alex at a desk sketching flows",
